@@ -6,7 +6,7 @@ Drafts considered
     The winner turns coffee rings on the desk into unanswered phone rings.
 
 Revision note
-    I moved the refill plea up front so "pick up" gets the last word.
+    After the first run, I cut the cream joke so "hold" could do double duty.
 """
 
 import os
@@ -26,7 +26,7 @@ def main() -> None:
     (output_dir / "entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
 
     print(ENTRY)
-    print(f"{count}/{LIMIT} characters. Still room for cream.")
+    print(f"{count}/{LIMIT} characters. Please hold. By the handle.")
 
 
 if __name__ == "__main__":
